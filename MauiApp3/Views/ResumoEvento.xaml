@@ -1,0 +1,27 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp3.Views.ResumoEvento"
+             NavigationPage.HasNavigationBar="False">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="Resumo do Evento"
+               FontSize="40"
+               HorizontalOptions="Center"/>
+
+        <Label Text="{Binding Nome}" FontSize="22"/>
+        <Label Text="{Binding Local}" FontSize="20"/>
+
+        <Label Text="Datas:" FontSize="18"/>
+        <Label Text="{Binding DataInicio, StringFormat='Início: {0:dd/MM/yyyy}'}"/>
+        <Label Text="{Binding DataTermino, StringFormat='Término: {0:dd/MM/yyyy}'}"/>
+
+        <Label Text="{Binding Participantes, StringFormat='Participantes: {0}'}"/>
+        <Label Text="{Binding CustoPorParticipante, StringFormat='Custo por participante: R$ {0:F2}'}"/>
+
+        <Label Text="{Binding DuracaoDias, StringFormat='Duração em dias: {0}'}"/>
+        <Label Text="{Binding CustoTotal, StringFormat='Custo Total: R$ {0:F2}'}"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>
